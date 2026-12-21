@@ -1,0 +1,9 @@
+neuron_id,cell_type,species,seed,n_nodes
+neuron_01_compact_interneuron,interneuron,synthetic,101,19
+neuron_02_small_stellate,stellate,synthetic,102,43
+neuron_03_medium_interneuron,interneuron,synthetic,103,57
+neuron_04_small_pyramidal,pyramidal,synthetic,104,64
+neuron_05_medium_stellate,stellate,synthetic,105,85
+neuron_06_medium_pyramidal,pyramidal,synthetic,106,136
+neuron_07_large_pyramidal,pyramidal,synthetic,107,181
+neuron_08_wide_projection,projection,synthetic,108,249
