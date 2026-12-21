@@ -1,0 +1,13 @@
+task,score_metric,method_a,method_b,statistic,p_value
+classification,balanced_accuracy,LogisticRegression,RBF_SVM,2.0,0.375
+classification,macro_f1,LogisticRegression,RBF_SVM,3.0,0.625
+classification,balanced_accuracy,LogisticRegression,RandomForest,3.0,1.0
+classification,macro_f1,LogisticRegression,RandomForest,4.0,0.875
+classification,balanced_accuracy,LogisticRegression,KNN,1.5,0.1875
+classification,macro_f1,LogisticRegression,KNN,1.0,0.125
+classification,balanced_accuracy,RBF_SVM,RandomForest,3.5,0.375
+classification,macro_f1,RBF_SVM,RandomForest,5.0,0.625
+classification,balanced_accuracy,RBF_SVM,KNN,0.0,0.25
+classification,macro_f1,RBF_SVM,KNN,0.0,0.125
+classification,balanced_accuracy,RandomForest,KNN,1.5,0.1875
+classification,macro_f1,RandomForest,KNN,3.0,0.3125

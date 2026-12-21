@@ -116,7 +116,7 @@ def _query_reconstruction_files_rest(
         for wkf in rec.get("well_known_files", []):
             wkf_type = (wkf.get("well_known_file_type") or {}).get("name", "")
             wkf_path = str(wkf.get("path", "")).lower()
-            if wkf_type == RECONSTRUCTION_FILE_TYPE or wkf_path.endswith(".swc"):
+            if wkf_type == RECONSTRUCTION_FILE_TYPE and wkf_path.endswith(".swc"):
                 mapping[int(sid)] = int(wkf["id"])
                 break
     return mapping

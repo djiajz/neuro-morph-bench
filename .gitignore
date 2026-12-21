@@ -1,0 +1,5 @@
+
+data/allen_swc/
+__pycache__/
+.pytest_cache/
+
